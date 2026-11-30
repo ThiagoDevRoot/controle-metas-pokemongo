@@ -41031,6 +41031,33 @@ hr {
     display: block;
 }
 
+#Kanto41_1_EVento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto41_1_EVento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#Kanto42_1_EVento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+    margin-left: 5%;
+}
+
+#Kanto42_1_EVento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 #ShinyKanto54_1_Evento {
     background-color: #836FFF;
     width: 17%;
@@ -41061,6 +41088,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #ShinyKanto94_1_Evento img {
@@ -41068,6 +41096,7 @@ hr {
     max-height: 100%;
     margin: auto;
     display: block;
+
 }
 
 #ShinyKanto94_3_Evento {
@@ -41087,7 +41116,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #ShinyJohto12_1_Evento img {
@@ -41127,6 +41155,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #ShinyJohto74_1_Evento img {
@@ -41153,7 +41182,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #ShinyUnova137_1_Evento img {
