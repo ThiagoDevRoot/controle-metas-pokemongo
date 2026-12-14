@@ -21380,6 +21380,19 @@ hr {
     display: block;
 }
 
+#ShundoHoenn138{
+    background-color: #C71585;
+    width: 17%;
+    height: 25%;
+}
+
+#ShundoHoenn138 img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 
 #ShundoUnova10{
     background-color: #C71585;
@@ -21398,6 +21411,7 @@ hr {
     background-color: #C71585;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #ShundoUnova100 img {
@@ -23239,6 +23253,59 @@ hr {
 }
 
 #Kanto113_1_Eventog img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#Kanto131_1_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto131_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#Kanto131_2_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+    margin-left: 5%;
+}
+
+#Kanto131_2_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#Kanto132_1_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto132_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#Kanto132_2_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto132_2_Evento img {
     max-width: 100%;
     max-height: 100%;
     margin: auto;
@@ -31303,7 +31370,7 @@ hr {
 }
 
 #ShinySinnoh123{
-    background-color: #FF99FF;
+    background-color: #FFD700;
     width: 17%;
     height: 25%;
     position: relative;
@@ -41112,6 +41179,19 @@ hr {
     display: block;
 }
 
+#ShinyKanto94_4_Evento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#ShinyKanto94_4_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 #ShinyJohto12_1_Evento {
     background-color: #836FFF;
     width: 17%;
@@ -41142,6 +41222,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #ShinyJohto65_1_Evento img {
@@ -41155,10 +41236,22 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #ShinyJohto74_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#ShinyJohto83_1_Evento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#ShinyJohto83_1_Evento img {
     max-width: 100%;
     max-height: 100%;
     margin: auto;
@@ -41195,6 +41288,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #ShinyKalos109_1_Evento img {
