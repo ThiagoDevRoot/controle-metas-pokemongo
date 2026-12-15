@@ -15512,12 +15512,10 @@ hr {
     max-height: 100%;
     margin: auto;
     display: block;
-    background-image: url("back_lucky_new.png");
-    background-repeat: no-repeat;
 }
 
 #Galar06 {
-    background-color: #FF99FF;
+    background-color: #00FFFF;
     width: 17%;
     height: 25%;
     position: relative;
@@ -15530,8 +15528,6 @@ hr {
     max-height: 100%;
     margin: auto;
     display: block;
-    background-image: url("back_lucky_new.png");
-    background-repeat: no-repeat;
 }
 
 #Galar07 {
@@ -20059,14 +20055,14 @@ hr {
     background-repeat: no-repeat;
 }
 
-#Unova84_Sortudo {
+#Unova86_Sortudo {
     background-color: #FFD700;
     width: 17%;
     height: 25%;
     position: relative;
 }
 
-#Unova84_Sortudo img {
+#Unova86_Sortudo img {
     max-width: 100%;
     max-height: 100%;
     margin: auto;
@@ -41218,11 +41214,24 @@ hr {
     display: block;
 }
 
-#ShinyJohto65_1_Evento {
+#ShinyJohto18_1_Evento {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
     margin-left: 5%;
+}
+
+#ShinyJohto18_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#ShinyJohto65_1_Evento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
 }
 
 #ShinyJohto65_1_Evento img {
@@ -41258,10 +41267,24 @@ hr {
     display: block;
 }
 
+#ShinySinnoh07_1_Evento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#ShinySinnoh07_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 #ShinyUnova30_1_Evento {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #ShinyUnova30_1_Evento img {
@@ -41288,7 +41311,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #ShinyKalos109_1_Evento img {
