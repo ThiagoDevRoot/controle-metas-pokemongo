@@ -21472,10 +21472,24 @@ hr {
     display: block;
 }
 
+#Kanto03_1_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto03_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 #Kanto03_2_Evento{
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto03_2_Evento img {
@@ -21489,7 +21503,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto03_3_Evento img {
@@ -21542,6 +21555,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto04_4_Evento img {
@@ -21555,7 +21569,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto05_2_Evento img {
@@ -21591,10 +21604,24 @@ hr {
     display: block;
 }
 
+#Kanto06_1_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto06_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 #Kanto06_2_Evento{
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto06_2_Evento img {
@@ -21621,7 +21648,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto06_4_Evento img {
@@ -21661,6 +21687,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto07_3_Evento img {
@@ -21687,7 +21714,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto08_1_Evento img {
@@ -21727,9 +21753,23 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto09_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#Kanto09_2_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto09_2_Evento img {
     max-width: 100%;
     max-height: 100%;
     margin: auto;
@@ -21753,7 +21793,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto09_4_Evento img {
@@ -21780,6 +21819,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto20_1_Evento img {
@@ -21819,7 +21859,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_3_Evento img {
@@ -21846,6 +21885,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_5_Evento img {
@@ -21885,7 +21925,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_8_Evento img {
@@ -21912,6 +21951,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_10_Evento img {
@@ -21947,11 +21987,23 @@ hr {
     display: block;
 }
 
+#Kanto25_13_Evento{
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#Kanto25_13_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 #Kanto25_14_Evento{
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_14_Evento img {
@@ -21965,6 +22017,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_16_Evento img {
@@ -22017,7 +22070,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_20_Evento img {
@@ -22031,6 +22083,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_21_Evento img {
@@ -22083,7 +22136,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_25_Evento img {
@@ -22097,6 +22149,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_26_Evento img {
@@ -22149,7 +22202,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_30_Evento img {
@@ -22163,6 +22215,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_33_Evento img {
@@ -22215,7 +22268,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_42_Evento img {
@@ -22229,6 +22281,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_44_Evento img {
@@ -22281,7 +22334,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_48_Evento img {
@@ -22295,6 +22347,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_49_Evento img {
@@ -22348,7 +22401,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_55_Evento img {
@@ -22362,6 +22414,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_56_Evento img {
@@ -22414,7 +22467,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_60_Evento img {
@@ -22428,6 +22480,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_64_Evento img {
@@ -22480,7 +22533,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_69_Evento img {
@@ -22494,6 +22546,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_70_Evento img {
@@ -22546,7 +22599,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_78_Evento img {
@@ -22560,6 +22612,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_79_Evento img {
@@ -22612,7 +22665,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_91_Evento img {
@@ -22626,6 +22678,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_92_Evento img {
@@ -22678,7 +22731,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto25_96_Evento img {
@@ -22692,6 +22744,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto25_102_Evento img {
@@ -22744,7 +22797,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto26_3_Evento img {
@@ -22758,6 +22810,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto26_4_Evento img {
@@ -22810,7 +22863,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto26_8_Evento img {
@@ -22824,6 +22876,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto26_11_Evento img {
@@ -22876,7 +22929,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto31_1_Evento img {
@@ -22890,6 +22942,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto33_1_Evento img {
@@ -22942,7 +22995,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto39_1_Evento img {
@@ -22956,6 +23008,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto41_1_Evento img {
@@ -23008,7 +23061,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto51_1_Evento img {
@@ -23022,6 +23074,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto54_1_Evento img {
@@ -23074,7 +23127,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto77_1_Evento img {
@@ -23088,6 +23140,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto78_1_Evento img {
@@ -23140,7 +23193,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto88_1_Evento img {
@@ -23154,6 +23206,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto89_1_Evento img {
@@ -23206,7 +23259,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto94_4_Evento img {
@@ -23220,6 +23272,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto104_1_Evento img {
@@ -23272,7 +23325,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
 }
 
 #Kanto131_2_Evento img {
@@ -23286,6 +23338,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%;
 }
 
 #Kanto132_1_Evento img {
@@ -41284,7 +41337,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%;
+    margin-left: 5%; 
 }
 
 #ShinySinnoh07_1_Evento img {
@@ -41314,6 +41367,19 @@ hr {
 }
 
 #ShinyUnova137_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#ShinyKalos07_1_Evento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#ShinyKalos07_1_Evento img {
     max-width: 100%;
     max-height: 100%;
     margin: auto;
