@@ -13524,9 +13524,10 @@ hr {
 }
 
 #Kalos107{
-    background-color: darkgray;
+    background-color: #00FFFF;
     width: 17%;
     height: 25%;
+    position: relative;
 }
 
 #Kalos107 img {
@@ -13534,8 +13535,6 @@ hr {
     max-height: 100%;
     margin: auto;
     display: block;
-    background-image: url("back_lucky_new.png");
-    background-repeat: no-repeat;
 }
 
 #Kalos108{
@@ -41294,6 +41293,19 @@ hr {
     display: block;
 }
 
+#ShinyJohto43_1_Evento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#ShinyJohto43_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
 #ShinyJohto65_1_Evento {
     background-color: #836FFF;
     width: 17%;
@@ -41324,6 +41336,7 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%; 
 }
 
 #ShinyJohto83_1_Evento img {
@@ -41337,7 +41350,6 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
-    margin-left: 5%; 
 }
 
 #ShinySinnoh07_1_Evento img {
@@ -41390,9 +41402,23 @@ hr {
     background-color: #836FFF;
     width: 17%;
     height: 25%;
+    margin-left: 5%; 
 }
 
 #ShinyKalos109_1_Evento img {
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    display: block;
+}
+
+#ShinyPaldea83_1_Evento {
+    background-color: #836FFF;
+    width: 17%;
+    height: 25%;
+}
+
+#ShinyPaldea83_1_Evento img {
     max-width: 100%;
     max-height: 100%;
     margin: auto;
